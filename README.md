@@ -5,7 +5,7 @@
 This repository contains a tool that generates dynamically updated statistics 
 for your GitHub profile and LeetCode account.
 
-last automatic update: Monday, 21 December at 04:26 CET
+last automatic update: Tuesday, 22 December at 06:00 CET
 
 ![chart-bar](/assets/github-total-bicycle.svg)
 
